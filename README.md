@@ -2,6 +2,9 @@
 
 An interactive visualization of Gauss’s law in electric-displacement form. Move a **+4 nC** charge through a spherical Gaussian surface and watch the **net outward flux** and **enclosed free charge** update together.
 
+<img width="1964" height="1260" alt="image" src="https://github.com/user-attachments/assets/b2a9eb7d-e994-41d1-9f99-958416d8ad09" />
+
+
 ## Run locally
 
 Open [index.html](index.html) in a modern browser. The page works offline and contains all of its HTML, CSS, JavaScript, and SVG. It needs no installation, build, or local server.
